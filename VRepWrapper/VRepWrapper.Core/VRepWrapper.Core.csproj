@@ -1,0 +1,77 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Dlls\Common.Core.Collections.pdb" />
+    <None Remove="Dlls\Common.Core.Delegates.pdb" />
+    <None Remove="Dlls\Common.Core.Logging.pdb" />
+    <None Remove="Dlls\Common.Core.Results.pdb" />
+    <None Remove="Dlls\Common.Core.Threading.pdb" />
+    <None Remove="Dlls\Common.Core.Time.pdb" />
+    <None Remove="Dlls\Common.Core.ViewModels.pdb" />
+    <None Remove="Dlls\LibUA.pdb" />
+    <None Remove="Dlls\OPCUA.Core.pdb" />
+    <None Remove="Dlls\OPCUA.Logging.pdb" />
+    <None Remove="Dlls\OPCUA.Server.deps.json" />
+    <None Remove="Dlls\OPCUA.Server.pdb" />
+    <None Remove="Dlls\remoteApi.dll" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Dlls\remoteApi.dll">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.2.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="Common.Core.Collections">
+      <HintPath>Common.Core.Collections.dll</HintPath>
+    </Reference>
+    <Reference Include="Common.Core.Delegates">
+      <HintPath>Common.Core.Delegates.dll</HintPath>
+    </Reference>
+    <Reference Include="Common.Core.Logging">
+      <HintPath>Common.Core.Logging.dll</HintPath>
+    </Reference>
+    <Reference Include="Common.Core.Results">
+      <HintPath>Common.Core.Results.dll</HintPath>
+    </Reference>
+    <Reference Include="Common.Core.Threading">
+      <HintPath>Common.Core.Threading.dll</HintPath>
+    </Reference>
+    <Reference Include="Common.Core.Time">
+      <HintPath>Common.Core.Time.dll</HintPath>
+    </Reference>
+    <Reference Include="Common.Core.ViewModels">
+      <HintPath>Common.Core.ViewModels.dll</HintPath>
+    </Reference>
+    <Reference Include="LibUA">
+      <HintPath>LibUA.dll</HintPath>
+    </Reference>
+    <Reference Include="OPCUA.Core">
+      <HintPath>OPCUA.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="OPCUA.Logging">
+      <HintPath>OPCUA.Logging.dll</HintPath>
+    </Reference>
+    <Reference Include="OPCUA.Server">
+      <HintPath>OPCUA.Server.dll</HintPath>
+    </Reference>
+    <Reference Include="Telerik.Windows.Controls">
+      <HintPath>..\..\Telerik.NetCore\Telerik.Windows.Controls.dll</HintPath>
+    </Reference>
+    <Reference Include="Telerik.Windows.Controls.Input">
+      <HintPath>..\..\Telerik.NetCore\Telerik.Windows.Controls.Input.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>

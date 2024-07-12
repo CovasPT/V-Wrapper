@@ -1,0 +1,10 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <ResourceDictionary.MergedDictionaries>
+        <ResourceDictionary Source="pack://application:,,,/ProjectCommonWPF;component/Resources/Icons.xaml" />
+    </ResourceDictionary.MergedDictionaries>
+<<<<<<< HEAD
+    <BitmapImage x:Key="TestImageIcon" UriSource="C:\Users\joao.amorim\Codigo\FTools\TestProject\TestProjectWPF\Resources\TestImage.png" />
+=======
+    <BitmapImage x:Key="TestImageIcon" UriSource="C:\Users\tiago\Desktop\Estagio\FTools\TestProject\TestProjectWPF\Resources\TestImage.png" />
+>>>>>>> origin/tentar
+</ResourceDictionary>

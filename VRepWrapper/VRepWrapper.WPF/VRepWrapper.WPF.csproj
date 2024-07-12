@@ -1,0 +1,65 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net7.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Resources\logo.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Resources\logo.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\VRepWrapper.Core\VRepWrapper.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="Common.Core.Collections">
+      <HintPath>..\VRepWrapper.Core\Dlls\Common.Core.Collections.dll</HintPath>
+    </Reference>
+    <Reference Include="Common.Core.Delegates">
+      <HintPath>..\VRepWrapper.Core\Dlls\Common.Core.Delegates.dll</HintPath>
+    </Reference>
+    <Reference Include="Common.Core.Logging">
+      <HintPath>..\VRepWrapper.Core\Dlls\Common.Core.Logging.dll</HintPath>
+    </Reference>
+    <Reference Include="Common.Core.Results">
+      <HintPath>..\VRepWrapper.Core\Dlls\Common.Core.Results.dll</HintPath>
+    </Reference>
+    <Reference Include="Common.Core.Threading">
+      <HintPath>..\VRepWrapper.Core\Dlls\Common.Core.Threading.dll</HintPath>
+    </Reference>
+    <Reference Include="Common.Core.Time">
+      <HintPath>..\VRepWrapper.Core\Dlls\Common.Core.Time.dll</HintPath>
+    </Reference>
+    <Reference Include="Common.Core.ViewModels">
+      <HintPath>..\VRepWrapper.Core\Dlls\Common.Core.ViewModels.dll</HintPath>
+    </Reference>
+    <Reference Include="LibUA">
+      <HintPath>..\VRepWrapper.Core\Dlls\LibUA.dll</HintPath>
+    </Reference>
+    <Reference Include="OPCUA.Core">
+      <HintPath>..\VRepWrapper.Core\Dlls\OPCUA.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="OPCUA.Logging">
+      <HintPath>..\VRepWrapper.Core\Dlls\OPCUA.Logging.dll</HintPath>
+    </Reference>
+    <Reference Include="OPCUA.Server">
+      <HintPath>..\VRepWrapper.Core\Dlls\OPCUA.Server.dll</HintPath>
+    </Reference>
+    <Reference Include="Telerik.Windows.Controls">
+      <HintPath>..\..\Telerik.NetCore\Telerik.Windows.Controls.dll</HintPath>
+    </Reference>
+    <Reference Include="Telerik.Windows.Controls.Input">
+      <HintPath>..\..\Telerik.NetCore\Telerik.Windows.Controls.Input.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>

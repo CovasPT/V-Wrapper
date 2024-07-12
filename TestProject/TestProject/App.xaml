@@ -1,0 +1,18 @@
+﻿<Common:Application
+    x:Class="TestProject.App"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:Common="clr-namespace:Common;assembly=CommonWPF"
+    xmlns:local="clr-namespace:TestProject">
+    <Common:Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="pack://application:,,,/TestProjectWPF;component/Resources/ColorPalette.xaml" />
+                <ResourceDictionary Source="pack://application:,,,/TestProjectWPF;component/Resources/Brushes.xaml" />
+                <ResourceDictionary Source="pack://application:,,,/TestProjectWPF;component/Resources/Icons.xaml" />
+                <ResourceDictionary Source="pack://application:,,,/TestProjectWPF;component/Resources/Styles.xaml" />
+                <ResourceDictionary Source="pack://application:,,,/TestProjectWPF;component/Resources/Converters.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </Common:Application.Resources>
+</Common:Application>

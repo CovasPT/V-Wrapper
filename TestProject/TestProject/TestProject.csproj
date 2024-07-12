@@ -1,0 +1,41 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net7.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Codon" Version="2.5.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ProjectCommonCore\ProjectCommonCore.csproj" />
+    <ProjectReference Include="..\ProjectCommonWPF\ProjectCommonWPF.csproj" />
+    <ProjectReference Include="..\TestProjectWPF\TestProjectWPF.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="CommonCore">
+      <HintPath>..\..\CommonCore.dll</HintPath>
+    </Reference>
+    <Reference Include="CommonWPF">
+      <HintPath>..\..\CommonWPF.dll</HintPath>
+    </Reference>
+    <Reference Include="Telerik.Windows.Controls">
+      <HintPath>..\..\Telerik.NetCore\Telerik.Windows.Controls.dll</HintPath>
+    </Reference>
+    <Reference Include="Telerik.Windows.Controls.GridView">
+      <HintPath>..\..\Telerik.NetCore\Telerik.Windows.Controls.GridView.dll</HintPath>
+    </Reference>
+    <Reference Include="Telerik.Windows.Controls.Input">
+      <HintPath>..\..\Telerik.NetCore\Telerik.Windows.Controls.Input.dll</HintPath>
+    </Reference>
+    <Reference Include="Telerik.Windows.Data">
+      <HintPath>..\..\Telerik.NetCore\Telerik.Windows.Data.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+
+</Project>
