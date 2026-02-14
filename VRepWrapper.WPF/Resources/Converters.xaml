@@ -1,0 +1,10 @@
+<ResourceDictionary
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:c="clr-namespace:VRepWrapper.Core">
+    <ResourceDictionary.MergedDictionaries>
+        <ResourceDictionary Source="pack://application:,,,/CommonWPF;component/Resources/Converters.xaml" />
+    </ResourceDictionary.MergedDictionaries>
+
+    <c:RadNumericValueConverter x:Key="RadNumericValueConverter" />
+</ResourceDictionary>
